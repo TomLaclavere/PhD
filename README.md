@@ -29,7 +29,7 @@ This ensures all required packages are installed, including:
 
 | OS | Command |
 |----|---------|
-| **Ubuntu / Debian** | ```sudo apt update sudo apt install -y texlive-latex-extra texlive-bibtex-extra texlive-plain-generic biber latexmk ``` |
+| **Ubuntu / Debian** | ```sudo apt install -y texlive-latex-extra texlive-bibtex-extra texlive-plain-generic biber latexmk ``` |
 | **Fedora** | ```sudo dnf install -y texlive-collection-latex texlive-collection-latexrecommended texlive-collection-latexextra texlive-collection-plaingeneric biber latexmk ``` |
 | **Arch Linux / Manjaro** | ```sudo pacman -S --needed texlive-core texlive-latexextra texlive-bibtexextra texlive-binextra texlive-plaingeneric biber ``` |
 | **macOS (Homebrew)** | ```brew install --cask mactex biber ``` |
