@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Academic Portfolio - Thesis Achievements</title>
+    <meta name="description" content="PhD thesis, publications, conferences and research work in cosmology with the QUBIC instrument.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tom Laclavère – Academic Portfolio">
+    <meta property="og:description" content="PhD thesis, publications, conferences and research work in cosmology with the QUBIC instrument.">
+    <meta property="og:url" content="https://tomlaclavere.github.io/PhD/website.html">
+    <meta property="og:image" content="https://tomlaclavere.github.io/PhD/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 
