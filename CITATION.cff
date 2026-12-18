@@ -1,13 +1,16 @@
 cff-version: 1.2.0
-title: "QUBIC Data Analysis: Realistic astrophysical comonents reconstruction and atmosphereic mitigation using spectral-imaging."
+title: "QUBIC Data Analysis: Realistic astrophysical components reconstruction and atmospheric mitigation using spectral imaging"
 message: "If you use this work, please cite it as below."
 type: thesis
 authors:
   - family-names: Laclavère
     given-names: Tom
-date-released: 2026-01-01
+    orcid: "https://orcid.org/0009-0006-4597-6690"
+    affiliation: "Université Paris Cité, CNRS, Astroparticule et Cosmologie (APC)"
+date-released: 2026-09-25
 license: CC-BY-4.0
 repository-code: https://github.com/TomLaclavere/PhD
+url: https://tomlaclavere.github.io/PhD/website.html
 keywords:
   - physics
   - cosmology
